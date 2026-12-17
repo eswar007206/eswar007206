@@ -473,7 +473,7 @@ Secured 2nd place among 95 participants. Also received Most Liked LinkedIn Post 
 | --- | --- |
 | **Projects** | 27 public repositories |
 | **Contributions** | 1,484 |
-| **Last 365 days** | 1,234 |
+| **Last 365 days** | 1,232 |
 | **2024** | 72 |
 | **2025** | 213 |
 | **2026** | 1,199 |
